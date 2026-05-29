@@ -1,7 +1,7 @@
 plugins:
-  default_component_enabled: true
   packages:
-    - ccx_messaging
+    - ccx_rules_ocp
+    - ccx_rules_processing
 service:
   extract_timeout:
   extract_tmp_dir: /var/tmp/ccx 
