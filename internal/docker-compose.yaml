@@ -134,7 +134,7 @@ services:
         condition: service_started
 
   rules-processing:
-    image: quay.io/redhat-services-prod/obsint-processing-tenant/ccx-messaging/ccx-messaging:latest
+    image: quay.io/redhat-services-prod/obsint-processing-tenant/data-pipeline/data-pipeline:latest
     container_name: rules-processing
     command:
       - ccx-messaging
